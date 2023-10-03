@@ -6,5 +6,5 @@ In addition to the standard pipeline, there is also an overview of the additiona
 
 Enjoy using Ninetails!
 
-<img src="https://user-images.githubusercontent.com/68285258/168554098-a5a5dee9-2c8f-4351-86b4-e6420a5b8ced.png" align="right" width="200" height="220"/>
+<img src="https://user-images.githubusercontent.com/68285258/168554098-a5a5dee9-2c8f-4351-86b4-e6420a5b8ced.png" align="center" width="200" height="220"/>
 
