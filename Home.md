@@ -1,3 +1,5 @@
+# Welcome to Ninetails' Wiki!
+
 Here you will find a user's guide and tips to make working with Ninetails fun and easy. 
 
 In addition to the standard pipeline, there is also an overview of the additional features the package is equipped with.
